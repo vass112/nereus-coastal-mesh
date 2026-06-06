@@ -1,0 +1,43 @@
+Processing esp32dev (platform: espressif32; board: esp32dev; framework: arduino)
+--------------------------------------------------------------------------------
+Verbose mode can be enabled via `-v, --verbose` option
+CONFIGURATION: https://docs.platformio.org/page/boards/espressif32/esp32dev.html
+PLATFORM: Espressif 32 (55.3.37) > Espressif ESP32 Dev Module
+HARDWARE: ESP32 240MHz, 320KB RAM, 4MB Flash
+DEBUG: Current (cmsis-dap) External (cmsis-dap, esp-bridge, esp-prog, iot-bus-jtag, jlink, minimodule, olimex-arm-usb-ocd, olimex-arm-usb-ocd-h, olimex-arm-usb-tiny-h, olimex-jtag-tiny, tumpa)
+PACKAGES: 
+ - contrib-piohome @ 3.4.4 
+ - framework-arduinoespressif32 @ 3.3.7 
+ - framework-arduinoespressif32-libs @ 5.5.0+sha.87912cd291 
+ - tool-esptoolpy @ 5.1.2 
+ - toolchain-xtensa-esp-elf @ 14.2.0+20251107
+*** Applied include path shortening for 296 framework paths ***
+*** Path length reduced from 33634 to ~11820 characters ***
+*** Estimated savings: 21312 characters ***
+LDF: Library Dependency Finder -> https://bit.ly/configure-pio-ldf
+LDF Modes: Finder ~ chain, Compatibility ~ soft
+Found 47 compatible libraries
+Scanning dependencies...
+Dependency Graph
+|-- RadioLib @ 6.6.0
+|-- ESPAsyncWebServer @ 3.6.0
+|-- ArduinoJson @ 7.4.2
+|-- SPI @ 3.3.7
+|-- DNSServer @ 3.3.7
+|-- WiFi @ 3.3.7
+Building in release mode
+Compiling .pio\build\esp32dev\src\lora_manager.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\USB.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\USBCDC.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\USBMSC.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\WMath.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\WString.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\base64.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\cbuf.cpp.o
+Compiling .pio\build\esp32dev\FrameworkArduino\chip-debug-report.cpp.o
+src/lora_manager.cpp: In member function 'bool LoRaManager::begin()':
+src/lora_manager.cpp:19:12: error: 'class SX1278' has no member named 'RADIOLIB_MODULE'
+   19 |     _radio.RADIOLIB_MODULE.setSpi(loraSPI);
+      |            ^~~~~~~~~~~~~~~
+*** [.pio\build\esp32dev\src\lora_manager.cpp.o] Error 1
+========================= [FAILED] Took 31.89 seconds =========================
